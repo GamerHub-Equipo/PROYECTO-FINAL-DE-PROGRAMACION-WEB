@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title description">
+  <title id="title">Ilustración de Xbox Series S</title>
+  <desc id="description">Consola compacta blanca con ventilador circular negro y control inalámbrico</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34414f"/>
+      <stop offset="1" stop-color="#101522"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="24" fill="url(#bg)"/>
+  <circle cx="320" cy="190" r="150" fill="#a78bfa" opacity=".12"/>
+  <ellipse cx="318" cy="341" rx="175" ry="18" fill="#080b12" opacity=".55"/>
+  <path d="M174 143q0-22 23-22h213q19 0 25 21l26 133q5 24-19 30l-218 50q-24 5-29-20z" fill="url(#body)" stroke="#9ba8b8" stroke-width="3"/>
+  <circle cx="327" cy="197" r="69" fill="#10151c"/>
+  <circle cx="327" cy="197" r="55" fill="#171f29"/>
+  <circle cx="327" cy="197" r="39" fill="none" stroke="#738096" stroke-width="2"/>
+  <g stroke="#7d899b" stroke-width="3" opacity=".8">
+    <path d="M327 145v104M275 197h104M290 160l74 74m0-74-74 74"/>
+  </g>
+  <circle cx="327" cy="197" r="8" fill="#a78bfa"/>
+  <g transform="translate(414 276)">
+    <path d="M14 30c2-13 9-20 19-20h35c10 0 17 7 19 20l5 27c2 9-8 14-15 8L62 53H39L25 65c-7 6-17 1-15-8z" fill="#e7edf5" stroke="#8b5cf6" stroke-width="3"/>
+    <path d="M36 28v16m-8-8h16" stroke="#29364b" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="71" cy="34" r="3" fill="#8b5cf6"/>
+    <circle cx="80" cy="43" r="3" fill="#8b5cf6"/>
+  </g>
+  <text x="320" y="391" fill="#f8fafc" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">Xbox Series S</text>
+</svg>

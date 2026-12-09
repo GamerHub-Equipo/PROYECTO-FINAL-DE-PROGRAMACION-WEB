@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GamerHub - Detalle del producto</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- El contenido del menú depende de la sesión actual. -->
+  <header class="barra">
+    <a class="logo" href="index.html">GamerHub</a>
+    <nav id="navbar"></nav>
+  </header>
+
+  <main class="contenedor">
+    <a href="index.html" class="volver-catalogo">← Volver al catálogo</a>
+    <!-- detalle.js usa el parámetro ?id= de la URL para cargar el producto. -->
+    <p id="estadoDetalle" class="estado-catalogo" aria-live="polite">Cargando producto...</p>
+    <section id="detalleProducto"></section>
+  </main>
+
+  <!-- Las utilidades compartidas deben cargarse antes del script de esta página. -->
+  <script src="js/sesion.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/detalle.js"></script>
+</body>
+</html>

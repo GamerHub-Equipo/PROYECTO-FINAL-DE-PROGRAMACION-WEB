@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title description">
+  <title id="title">Ilustración de Xbox Series X</title>
+  <desc id="description">Consola negra vertical con ventilación verde y control inalámbrico</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3c35"/>
+      <stop offset="1" stop-color="#101522"/>
+    </linearGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#303a43"/>
+      <stop offset="1" stop-color="#111820"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="24" fill="url(#bg)"/>
+  <circle cx="315" cy="185" r="150" fill="#35d07f" opacity=".12"/>
+  <ellipse cx="319" cy="345" rx="142" ry="18" fill="#080b12" opacity=".6"/>
+  <path d="M245 78 365 57l34 25v240l-34 24-120-20z" fill="url(#tower)" stroke="#59636c" stroke-width="2"/>
+  <path d="M365 57v265l34-24V82z" fill="#141b21"/>
+  <ellipse cx="306" cy="119" rx="45" ry="23" fill="#17211e" stroke="#43e28c" stroke-width="3"/>
+  <g fill="#4be494" opacity=".9">
+    <circle cx="274" cy="116" r="3"/><circle cx="287" cy="107" r="3"/><circle cx="302" cy="102" r="3"/>
+    <circle cx="318" cy="102" r="3"/><circle cx="334" cy="107" r="3"/><circle cx="345" cy="116" r="3"/>
+    <circle cx="287" cy="126" r="3"/><circle cx="302" cy="132" r="3"/><circle cx="318" cy="132" r="3"/>
+    <circle cx="334" cy="126" r="3"/>
+  </g>
+  <circle cx="263" cy="307" r="4" fill="#43e28c"/>
+  <g transform="translate(413 274)">
+    <path d="M14 30c2-13 9-20 19-20h35c10 0 17 7 19 20l5 27c2 9-8 14-15 8L62 53H39L25 65c-7 6-17 1-15-8z" fill="#303941" stroke="#43e28c" stroke-width="3"/>
+    <path d="M36 28v16m-8-8h16" stroke="#dce8df" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="71" cy="34" r="3" fill="#43e28c"/>
+    <circle cx="80" cy="43" r="3" fill="#43e28c"/>
+  </g>
+  <text x="320" y="391" fill="#f8fafc" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">Xbox Series X</text>
+</svg>
