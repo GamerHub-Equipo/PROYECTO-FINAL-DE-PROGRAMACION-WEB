@@ -99,7 +99,69 @@ const obtenerMisPedidos = async (req, res) => {
     }
 };
 
+// estados que puede tener un pedido
+const ESTADOS_VALIDOS = ["pendiente", "enviado", "entregado"];
+
+// GET /pedidos - Lista todos los pedidos con el nombre y correo del cliente (admin)
+const listarTodosLosPedidos = async (req, res) => {
+    try {
+        const pedidos = await Pedido.find()
+            .populate("usuario", "nombre email")
+            .sort({ fecha: -1 });
+
+        return res.status(200).json(pedidos);
+    } catch (error) {
+        console.error("Error al listar los pedidos:", error);
+        return res
+            .status(500)
+            .json({ mensaje: "Error del servidor al listar los pedidos." });
+    }
+};
+
+// PUT /pedidos/:id/estado - Cambia el estado de un pedido (admin)
+const cambiarEstadoPedido = async (req, res) => {
+    try {
+        const { id } = req.params;
+        const { estado } = req.body || {};
+
+        // validar que el id tenga formato de MongoDB
+        if (!/^[a-f\d]{24}$/i.test(id)) {
+            return res
+                .status(400)
+                .json({ mensaje: "El id del pedido no es válido." });
+        }
+
+        if (!ESTADOS_VALIDOS.includes(estado)) {
+            return res.status(400).json({
+                mensaje: `Estado inválido. Usa uno de estos: ${ESTADOS_VALIDOS.join(", ")}.`,
+            });
+        }
+
+        const pedido = await Pedido.findByIdAndUpdate(
+            id,
+            { estado },
+            { returnDocument: "after", runValidators: true },
+        ).populate("usuario", "nombre email");
+
+        if (!pedido) {
+            return res.status(404).json({ mensaje: "Pedido no encontrado." });
+        }
+
+        return res.status(200).json({
+            mensaje: `El pedido ahora está "${estado}".`,
+            pedido,
+        });
+    } catch (error) {
+        console.error("Error al cambiar el estado del pedido:", error);
+        return res
+            .status(500)
+            .json({ mensaje: "Error del servidor al cambiar el estado." });
+    }
+};
+
 module.exports = {
     crearPedido,
     obtenerMisPedidos,
+    listarTodosLosPedidos,
+    cambiarEstadoPedido,
 };
