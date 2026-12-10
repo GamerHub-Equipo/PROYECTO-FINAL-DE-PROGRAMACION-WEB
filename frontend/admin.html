@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GamerHub - Panel de administración</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="logo" href="index.html">GamerHub</a>
+    <nav id="navbar"></nav>
+  </header>
+
+  <main class="contenedor">
+    <h1>Panel de administración</h1>
+
+    <div class="pestanas-admin" role="tablist">
+      <button type="button" class="pestana activa" data-seccion="seccionProductos" role="tab">Productos</button>
+      <button type="button" class="pestana" data-seccion="seccionPedidos" role="tab">Pedidos</button>
+    </div>
+
+    <!-- productos -->
+    <section id="seccionProductos" class="seccion-admin">
+      <form id="formProducto" class="formulario ancho form-admin" novalidate>
+        <h2 id="tituloForm">Nuevo producto</h2>
+        <div id="errorProducto" class="alerta alerta-error" style="display: none"></div>
+
+        <div class="campos-admin">
+          <div>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" maxlength="120">
+          </div>
+          <div>
+            <label for="marca">Marca</label>
+            <input type="text" id="marca" maxlength="60">
+          </div>
+          <div>
+            <label for="categoria">Categoría</label>
+            <input type="text" id="categoria" list="listaCategorias" placeholder="Ej: Consolas">
+            <datalist id="listaCategorias"></datalist>
+          </div>
+          <div>
+            <label for="subcategoria">Subcategoría</label>
+            <input type="text" id="subcategoria" list="listaSubcategorias" placeholder="Ej: PlayStation">
+            <datalist id="listaSubcategorias"></datalist>
+          </div>
+          <div>
+            <label for="precio">Precio (RD$)</label>
+            <input type="number" id="precio" min="0.01" step="0.01">
+          </div>
+          <div>
+            <label for="stock">Stock</label>
+            <input type="number" id="stock" min="0" step="1">
+          </div>
+          <div class="campo-completo">
+            <label for="descripcion">Descripción</label>
+            <textarea id="descripcion" rows="3"></textarea>
+          </div>
+          <div class="campo-completo campo-foto">
+            <div>
+              <label for="imagen">Foto del producto</label>
+              <input type="file" id="imagen" accept="image/jpeg,image/png,image/webp,image/gif">
+              <small id="ayudaFoto">JPG, PNG, WEBP o GIF de hasta 5 MB. Obligatoria al crear.</small>
+            </div>
+            <img id="vistaPrevia" class="vista-previa" alt="Vista previa de la foto" hidden>
+          </div>
+        </div>
+
+        <button type="submit" id="btnGuardar" class="btn">Crear producto</button>
+        <button type="button" id="btnCancelar" class="btn btn-gris" hidden>Cancelar edición</button>
+      </form>
+
+      <div class="cabecera-tabla">
+        <h2>Productos (<span id="totalProductos">0</span>)</h2>
+        <input type="search" id="buscarAdmin" class="buscador-admin" placeholder="Buscar por nombre">
+      </div>
+      <div class="tabla-scroll">
+        <table class="tabla-admin">
+          <thead>
+            <tr>
+              <th>Foto</th>
+              <th>Nombre</th>
+              <th>Categoría</th>
+              <th>Precio</th>
+              <th>Stock</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="cuerpoProductos"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- pedidos -->
+    <section id="seccionPedidos" class="seccion-admin" hidden>
+      <div class="cabecera-tabla">
+        <h2>Pedidos (<span id="totalPedidos">0</span>)</h2>
+        <select id="filtroEstado" class="buscador-admin" aria-label="Filtrar por estado">
+          <option value="">Todos los estados</option>
+          <option value="pendiente">Pendientes</option>
+          <option value="enviado">Enviados</option>
+          <option value="entregado">Entregados</option>
+        </select>
+      </div>
+      <div id="errorPedidos" class="alerta alerta-error" style="display: none"></div>
+      <div class="tabla-scroll">
+        <table class="tabla-admin">
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Cliente</th>
+              <th>Productos</th>
+              <th>Total</th>
+              <th>Estado</th>
+              <th>Cambiar estado</th>
+            </tr>
+          </thead>
+          <tbody id="cuerpoPedidos"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/sesion.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
