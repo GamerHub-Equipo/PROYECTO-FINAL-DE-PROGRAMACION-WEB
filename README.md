@@ -8,8 +8,7 @@ Backend con Node.js, Express, MongoDB (Mongoose), MVC y JWT. Frontend con HTML, 
 
 | Integrante | Área |
 |---|---|
-| Ashley | Autenticación y usuarios |
-| Alexander | Productos y catálogo |
+| Ashley Feliz | Autenticación y usuarios, productos y catálogo |
 | Abel | Carrito y pedidos |
 | Gilberto Feliz | Panel de administración, seed y documentación |
 
