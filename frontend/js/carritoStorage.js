@@ -16,7 +16,6 @@ function guardarCarrito(carrito) {
     localStorage.setItem(CARRITO_KEY, JSON.stringify(carrito));
 }
 
-// Función que usará Alexander en el catálogo y detalle
 function agregarAlCarrito(producto) {
     const carrito = obtenerCarrito();
     const indice = carrito.findIndex((item) => item._id === producto._id);
