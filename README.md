@@ -8,17 +8,17 @@ Backend con Node.js, Express, MongoDB (Mongoose), MVC y JWT. Frontend con HTML, 
 
 | Integrante | Área |
 |---|---|
-| Ashley | Autenticación y usuarios |
-| Alexander | Productos y catálogo |
+| Ashley Feliz | Autenticación y usuarios, productos y catálogo |
 | Abel | Carrito y pedidos |
 | Gilberto Feliz | Panel de administración, seed y documentación |
 
 ## Instalación
 
+Antes de iniciar, crea `backend/.env` localmente y configura las variables indicadas abajo. 
+
 ```bash
 cd backend
 npm install
-copy .env.example .env
 npm run seed
 npm run dev
 ```
@@ -29,7 +29,7 @@ Luego abrir `frontend/index.html` con Live Server. El backend corre en `http://l
 
 | Variable | Ejemplo |
 |---|---|
-| `MONGODB_URI` | `mongodb://127.0.0.1:27017/tienda` |
+| `MONGODB_URI` | `mongodb://127.0.0.1:27017/gamerhub` |
 | `PORT` | `3000` |
 | `JWT_SECRET` | una clave secreta cualquiera |
 
